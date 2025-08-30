@@ -1,0 +1,237 @@
+.mobile-view-container {
+  display: none; /* Hide by default on larger screens */
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px; /* Added border-radius for consistency */
+  margin: 20px auto; /* Added margin for spacing */
+  max-width: 1200px; /* Added max-width for consistency */
+}
+
+.mobile-slider {
+  width: 100%;
+  height: 380px;
+  position: relative;
+  border-radius: 20px; /* Added border-radius for consistency */
+  overflow: hidden; /* Ensure child border-radius is properly displayed */
+}
+
+.mobile-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease-in-out, visibility 0.8s;
+  z-index: 1;
+  border-radius: 20px; /* Added border-radius for consistency */
+}
+
+.mobile-slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+.mobile-slide-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  color: white;
+  border-radius: 20px; /* Added border-radius for consistency */
+}
+
+.mobile-slide-info {
+  margin-bottom: 15px;
+}
+
+.mobile-slide-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-family: 'Satisfy', cursive;
+}
+
+.mobile-slide-subtitle {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-family: 'Satisfy', cursive;
+}
+
+.mobile-slide-tagline {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.3);
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.mobile-slide-button {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  color: #FF6B6B;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.mobile-slide-button svg {
+  margin-left: 5px;
+}
+
+.mobile-products {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.mobile-product-card {
+  width: 48%;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  transition-delay: 0.2s;
+}
+
+.mobile-slide.active .mobile-product-card {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-slide.active .mobile-product-card:nth-child(2) {
+  transition-delay: 0.4s;
+}
+
+.mobile-product-image {
+  width: 100%;
+  height: 150px;
+  overflow: hidden;
+}
+
+.mobile-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-product-details {
+  padding: 10px;
+}
+
+.mobile-product-description {
+  font-size: 0.8rem;
+  color: #333;
+  margin-bottom: 6px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-product-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-product-price {
+  color: black;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.mobile-cart-icon-container {
+  cursor: pointer;
+  position: relative;
+  font-size: 18px;
+}
+
+/* Legacy mobile cart button style - keeping for reference, no longer used */
+/*
+.mobile-cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mobile-cart-button:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+
+.mobile-cart-icon {
+  font-size: 12px;
+}
+*/
+
+.mobile-product-price .currency,
+.mobile-product-price .decimal {
+  font-size: 0.6rem;
+  vertical-align: super;
+}
+
+.mobile-product-price .amount {
+  font-size: 0.9rem;
+}
+
+.mobile-slider-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.mobile-slider-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mobile-slider-dot.active {
+  background-color: white;
+  width: 20px;
+  border-radius: 4px;
+}
+
+/* Media query to show mobile view on smaller screens */
+@media (max-width: 768px) {
+  .mobile-view-container {
+    display: block;
+    margin: 20px; /* Adjusted margin for mobile */
+    max-width: none; /* Remove max-width on mobile */
+  }
+  
+  .mobile-slider {
+    height: 350px; /* Adjusted height for mobile */
+  }
+}

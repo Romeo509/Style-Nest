@@ -1,0 +1,299 @@
+/* Remove container styles since it's managed by slider now */
+
+.trend-slide {
+  width: 100%;
+  height: 400px; /* Adjusted height to fit within slider */
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #9370DB, #B19CD9);
+  color: white;
+  border-radius: 20px; /* Added border radius to the container */
+  overflow: hidden; /* Ensure content doesn't overflow the rounded corners */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Added subtle shadow for depth */
+}
+
+.trend-content {
+  display: flex;
+  height: 100%;
+  padding: 20px; /* Reduced padding to fit better */
+}
+
+.trend-info {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 15px;
+}
+
+.trend-title {
+  font-size: 2.8rem; /* Larger title */
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  font-family: 'Satisfy', cursive;
+}
+
+.trend-subtitle {
+  font-size: 1.3rem; /* Slightly larger subtitle */
+  margin-bottom: 15px;
+  letter-spacing: 0.5px; /* Added letter spacing for modern look */
+  font-family: 'Satisfy', cursive;
+}
+
+.trend-description {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  opacity: 0.9;
+  max-width: 90%;
+}
+
+.product-container {
+  width: 75%;
+  display: flex;
+  justify-content: center; /* Center the cards */
+  align-items: center;
+  gap: 25px; /* Using gap for equal spacing between cards */
+  padding: 10px;
+}
+
+.product-card {
+  width: 20%; /* Slightly smaller cards */
+  background: white;
+  border-radius: 12px; /* Rounder corners */
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Enhanced shadow */
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px); /* More pronounced hover effect */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-details {
+  padding: 12px;
+}
+
+.product-description {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  color: black;
+  font-weight: bold;
+}
+
+.cart-icon-container {
+  cursor: pointer;
+  position: relative;
+  font-size: 20px;
+}
+
+/* Legacy cart button style - keeping for reference, no longer used */
+/*
+.cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background-color: #9370DB;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cart-button:hover {
+  background-color: #7B68EE;
+  transform: scale(1.1);
+}
+
+.cart-icon {
+  font-size: 14px;
+}
+*/
+
+.product-image {
+  width: 100%;
+  height: 220px; /* Taller images */
+  overflow: hidden;
+  position: relative;
+}
+
+.product-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 70%, rgba(0,0,0,0.05) 100%); /* Subtle gradient overlay */
+  pointer-events: none;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.08);
+}
+
+/* Price styling for the new layout */
+.product-info .product-price {
+  color: black;
+  font-weight: bold;
+  padding: 0;
+  margin: 0;
+  background-color: transparent;
+  position: static;
+  box-shadow: none;
+  text-align: left;
+}
+
+/* Legacy price style - keeping for reference, no longer used */
+/* 
+.product-price {
+  padding: 12px 15px;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.9); 
+  position: relative;
+  bottom: 40px;
+  margin: 0 15px;
+  border-radius: 20px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+*/
+
+.currency {
+  font-size: 0.7rem;
+  vertical-align: super;
+}
+
+.amount {
+  font-size: 1.1rem;
+}
+
+.decimal {
+  font-size: 0.7rem;
+}
+
+.trend-button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.circle-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  color: #9370DB;
+  border-radius: 50%;
+  margin-right: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Added shadow */
+  transition: transform 0.2s;
+}
+
+.trend-button:hover .circle-icon {
+  transform: scale(1.1); /* Adding hover effect to button */
+}
+
+.trend-button span:not(.circle-icon) {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: letter-spacing 0.3s;
+}
+
+.trend-button:hover span:not(.circle-icon) {
+  letter-spacing: 1px; /* Spacing effect on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .trend-content {
+    flex-direction: column;
+  }
+  
+  .trend-info, .product-container {
+    width: 100%;
+  }
+  
+  .trend-info {
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .trend-description {
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+  
+  .product-container {
+    overflow-x: auto;
+    padding: 15px 0;
+    justify-content: flex-start; /* For scrolling on smaller screens */
+    gap: 20px;
+  }
+  
+  .product-card {
+    min-width: 170px;
+    flex-shrink: 0;
+  }
+  
+  .trend-slide {
+    height: auto;
+    min-height: 500px;
+  }
+  
+  .trend-button {
+    margin: 15px auto 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    min-width: 140px;
+  }
+  
+  .trend-title {
+    font-size: 2rem;
+  }
+  
+  .trend-subtitle {
+    font-size: 1rem;
+  }
+  
+  .trend-description {
+    font-size: 0.9rem;
+  }
+}
