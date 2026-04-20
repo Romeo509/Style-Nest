@@ -290,4 +290,15 @@
   .icon-item:first-child {
     margin-left: 0;
   }
+  
+  .main-nav a.active::after {
+    display: none;
+  }
+  
+  .main-nav a.active {
+    background-color: #000;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 4px;
+  }
 }
