@@ -91,13 +91,14 @@
 
 .mobile-products {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 10px;
   margin-top: auto;
   padding-bottom: 20px;
 }
 
 .mobile-product-card {
-  width: 48%;
+  width: 47%;
   background-color: white;
   border-radius: 8px;
   overflow: hidden;

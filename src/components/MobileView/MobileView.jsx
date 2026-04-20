@@ -5,14 +5,14 @@ import Notification from '../Notification/Notification';
 
 // Sample product data for Trends slide
 const trendProducts = [
-  { id: 1, image: 'https://via.placeholder.com/150x200/FFFFFF?text=TwoPiece+Set', price: 19.50, description: 'Two Piece Set', tag: '#TwoPieceSet' },
-  { id: 2, image: 'https://via.placeholder.com/150x200/FFC0CB?text=Pink+Set', price: 12.75, description: 'Pink Lounge Set', tag: '' }
+  { id: 1, image: 'https://i.pinimg.com/736x/a8/12/66/a812664b3e3e2e084365beb1639000f7.jpg', price: 19.50, description: 'Two Piece Set', tag: '#TwoPieceSet' },
+  { id: 2, image: 'https://i.pinimg.com/1200x/85/c9/17/85c9170a07b60400492176508bcc0bdc.jpg', price: 12.75, description: 'Pink Lounge Set', tag: '' }
 ];
 
 // Sample product data for Top Sellers slide
 const topSellerProducts = [
-  { id: 3, image: 'https://via.placeholder.com/150x200/000000?text=Black+Tumbler', price: 1.99, description: 'Insulated Tumbler', tag: '' },
-  { id: 4, image: 'https://via.placeholder.com/150x200/FFFFFF?text=Glass+Set', price: 0.99, description: 'Glass Set', tag: '' }
+  { id: 3, image: 'https://i.pinimg.com/1200x/8e/91/93/8e9193f0dee1ed911ef3b6920d1f19c6.jpg', price: 1.99, description: 'Insulated Tumbler', tag: '' },
+  { id: 4, image: 'https://i.pinimg.com/1200x/d7/48/45/d74845533fbd376bfaa64a46d511e8c7.jpg', price: 0.99, description: 'Glass Set', tag: '' }
 ];
 
 const MobileView = () => {
