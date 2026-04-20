@@ -4,9 +4,9 @@ import './TopSeller.css';
 import Notification from '../Notification/Notification';
 
 const topSellerProducts = [
-  { id: 5, image: 'https://via.placeholder.com/300x400/FFFFFF?text=Tumbler', price: 1.44, description: 'White Insulated Tumbler' },
-  { id: 6, image: 'https://via.placeholder.com/300x400/F5F5DC?text=LED+Mirror', price: 1.50, description: 'LED Vanity Mirror with Lights' },
-  { id: 7, image: 'https://via.placeholder.com/300x400/FFC0CB?text=Baby+Set', price: 8.88, description: 'Cozy Baby Clothing Set' }
+  { id: 5, image: 'https://i.pinimg.com/1200x/8e/91/93/8e9193f0dee1ed911ef3b6920d1f19c6.jpg', price: 1.44, description: 'White Insulated Tumbler' },
+  { id: 6, image: 'https://i.pinimg.com/1200x/d7/48/45/d74845533fbd376bfaa64a46d511e8c7.jpg', price: 1.50, description: 'LED Vanity Mirror with Lights' },
+  { id: 7, image: 'https://i.pinimg.com/736x/be/f4/53/bef453d8698ec334149fdf7062d12e02.jpg', price: 8.88, description: 'Cozy Baby Clothing Set' }
 ];
 
 const TopSeller = () => {

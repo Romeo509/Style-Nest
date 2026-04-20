@@ -3,16 +3,16 @@ import Category from './Category';
 
 // Sample products for Home & Kitchen category
 const homeKitchenProducts = [
-  { id: 1101, image: 'https://via.placeholder.com/300x400/FF6B6B?text=Home+1', title: 'Decorative Throw Pillow', price: 24.99, hasXS: true },
-  { id: 1102, image: 'https://via.placeholder.com/300x400/4ECDC4?text=Home+2', title: 'Ceramic Dinner Set', price: 39.99, hasXS: true },
-  { id: 1103, image: 'https://via.placeholder.com/300x400/1A535C?text=Kitchen+1', title: 'Non-Stick Cookware Set', price: 59.99, hasXS: true },
-  { id: 1104, image: 'https://via.placeholder.com/300x400/FFE66D?text=Home+3', title: 'Cozy Blanket', price: 34.99, hasXS: true },
-  { id: 1105, image: 'https://via.placeholder.com/300x400/FF9F1C?text=Kitchen+2', title: 'Coffee Maker', price: 49.99, hasXS: true },
-  { id: 1106, image: 'https://via.placeholder.com/300x400/6A0572?text=Home+4', title: 'Scented Candle Set', price: 19.99, hasXS: true },
-  { id: 1107, image: 'https://via.placeholder.com/300x400/1A936F?text=Kitchen+3', title: 'Cutting Board Set', price: 29.99, hasXS: true },
-  { id: 1108, image: 'https://via.placeholder.com/300x400/114B5F?text=Home+5', title: 'Wall Art', price: 42.99, hasXS: true },
-  { id: 1109, image: 'https://via.placeholder.com/300x400/F45B69?text=Kitchen+4', title: 'Blender', price: 37.99, hasXS: true },
-  { id: 1110, image: 'https://via.placeholder.com/300x400/5C80BC?text=Home+6', title: 'Bed Sheet Set', price: 27.99, hasXS: true }
+  { id: 1101, image: 'https://i.pinimg.com/1200x/8e/91/93/8e9193f0dee1ed911ef3b6920d1f19c6.jpg', title: 'Decorative Throw Pillow', price: 24.99, hasXS: true },
+  { id: 1102, image: 'https://i.pinimg.com/1200x/d7/48/45/d74845533fbd376bfaa64a46d511e8c7.jpg', title: 'Ceramic Dinner Set', price: 39.99, hasXS: true },
+  { id: 1103, image: 'https://i.pinimg.com/736x/be/f4/53/bef453d8698ec334149fdf7062d12e02.jpg', title: 'Non-Stick Cookware Set', price: 59.99, hasXS: true },
+  { id: 1104, image: 'https://i.pinimg.com/736x/a8/12/66/a812664b3e3e2e084365beb1639000f7.jpg', title: 'Cozy Blanket', price: 34.99, hasXS: true },
+  { id: 1105, image: 'https://i.pinimg.com/1200x/85/c9/17/85c9170a07b60400492176508bcc0bdc.jpg', title: 'Coffee Maker', price: 49.99, hasXS: true },
+  { id: 1106, image: 'https://i.pinimg.com/1200x/0c/07/2d/0c072d5957aa7a86df28bdd4e6416c22.jpg', title: 'Scented Candle Set', price: 19.99, hasXS: true },
+  { id: 1107, image: 'https://i.pinimg.com/1200x/0e/da/f9/0edaf921a665944b02b9be0000cb6fbe.jpg', title: 'Cutting Board Set', price: 29.99, hasXS: true },
+  { id: 1108, image: 'https://i.pinimg.com/1200x/e1/24/76/e1247634fb5620fa939327251e94b4bc.jpg', title: 'Wall Art', price: 42.99, hasXS: true },
+  { id: 1109, image: 'https://i.pinimg.com/736x/7b/49/81/7b49818db3fa938bf133cba70c26c0cd.jpg', title: 'Blender', price: 37.99, hasXS: true },
+  { id: 1110, image: 'https://i.pinimg.com/1200x/8e/91/93/8e9193f0dee1ed911ef3b6920d1f19c6.jpg', title: 'Bed Sheet Set', price: 27.99, hasXS: true }
 ];
 
 const HomeKitchen = () => {

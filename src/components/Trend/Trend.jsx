@@ -4,10 +4,10 @@ import { FiShoppingBag } from 'react-icons/fi';
 import Notification from '../Notification/Notification';
 
 const trendProducts = [
-  { id: 1, image: 'https://via.placeholder.com/300x400/FFFFFF?text=White+Dress', price: 12.80, description: 'Elegant White Backless Dress', rating: 4.8 },
-  { id: 2, image: 'https://via.placeholder.com/300x400/FFFFFF?text=Silk+Top', price: 12.35, description: 'Silky Draped Sleeveless Top', rating: 4.6 },
-  { id: 3, image: 'https://via.placeholder.com/300x400/FF0000?text=Red+Dress', price: 20.80, description: 'Red Maxi Evening Dress', rating: 4.9 },
-  { id: 4, image: 'https://via.placeholder.com/300x400/000080?text=Navy+Shirt', price: 11.30, description: 'Navy Contrast Collar Shirt', rating: 4.7 }
+  { id: 1, image: 'https://i.pinimg.com/736x/a8/12/66/a812664b3e3e2e084365beb1639000f7.jpg', price: 12.80, description: 'Elegant White Backless Dress', rating: 4.8 },
+  { id: 2, image: 'https://i.pinimg.com/1200x/85/c9/17/85c9170a07b60400492176508bcc0bdc.jpg', price: 12.35, description: 'Silky Draped Sleeveless Top', rating: 4.6 },
+  { id: 3, image: 'https://i.pinimg.com/1200x/0c/07/2d/0c072d5957aa7a86df28bdd4e6416c22.jpg', price: 20.80, description: 'Red Maxi Evening Dress', rating: 4.9 },
+  { id: 4, image: 'https://i.pinimg.com/1200x/0e/da/f9/0edaf921a665944b02b9be0000cb6fbe.jpg', price: 11.30, description: 'Navy Contrast Collar Shirt', rating: 4.7 }
 ];
 
 const Trend = () => {

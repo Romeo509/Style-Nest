@@ -1,11 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { FiSearch, FiUser, FiShoppingBag, FiX } from 'react-icons/fi';
 import { RiGlobalLine } from 'react-icons/ri';
 import Cart from '../Cart/Cart';
 import './Header.css';
 
 const Header = () => {
+  const location = useLocation();
   const [showSearchModal, setShowSearchModal] = useState(false);
   const [showCartModal, setShowCartModal] = useState(false);
   const [cartCount, setCartCount] = useState(0);
@@ -112,19 +113,19 @@ const Header = () => {
       
       <nav className="main-nav">
         <ul>
-          <li><Link to="/just-for-you">Just for You</Link></li>
-          <li><Link to="/new-in">New In</Link></li>
-          <li><Link to="/sale">Sale</Link></li>
-          <li><Link to="/women-clothing">Women Clothing</Link></li>
-          <li><Link to="/beachwear">Beachwear</Link></li>
-          <li><Link to="/kids">Kids</Link></li>
-          <li><Link to="/curve">Curve</Link></li>
-          <li><Link to="/men-clothing">Men Clothing</Link></li>
-          <li><Link to="/underwear-sleepwear">Underwear & Sleepwear</Link></li>
-          <li><Link to="/shoes">Shoes</Link></li>
-          <li><Link to="/home-kitchen">Home & Kitchen</Link></li>
-          <li><Link to="/jewelry-accessories">Jewelry & Accessories</Link></li>
-          <li><Link to="/beauty">Beauty</Link></li>
+          <li><Link to="/just-for-you" className={location.pathname === '/just-for-you' ? 'active' : ''}>Just for You</Link></li>
+          <li><Link to="/new-in" className={location.pathname === '/new-in' ? 'active' : ''}>New In</Link></li>
+          <li><Link to="/sale" className={location.pathname === '/sale' ? 'active' : ''}>Sale</Link></li>
+          <li><Link to="/women-clothing" className={location.pathname === '/women-clothing' ? 'active' : ''}>Women Clothing</Link></li>
+          <li><Link to="/beachwear" className={location.pathname === '/beachwear' ? 'active' : ''}>Beachwear</Link></li>
+          <li><Link to="/kids" className={location.pathname === '/kids' ? 'active' : ''}>Kids</Link></li>
+          <li><Link to="/curve" className={location.pathname === '/curve' ? 'active' : ''}>Curve</Link></li>
+          <li><Link to="/men-clothing" className={location.pathname === '/men-clothing' ? 'active' : ''}>Men Clothing</Link></li>
+          <li><Link to="/underwear-sleepwear" className={location.pathname === '/underwear-sleepwear' ? 'active' : ''}>Underwear & Sleepwear</Link></li>
+          <li><Link to="/shoes" className={location.pathname === '/shoes' ? 'active' : ''}>Shoes</Link></li>
+          <li><Link to="/home-kitchen" className={location.pathname === '/home-kitchen' ? 'active' : ''}>Home & Kitchen</Link></li>
+          <li><Link to="/jewelry-accessories" className={location.pathname === '/jewelry-accessories' ? 'active' : ''}>Jewelry & Accessories</Link></li>
+          <li><Link to="/beauty" className={location.pathname === '/beauty' ? 'active' : ''}>Beauty</Link></li>
         </ul>
       </nav>
     </header>
